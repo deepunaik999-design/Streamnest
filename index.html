@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FlexBoard — the smart color-coded push-up board that targets every muscle. Build chest, shoulders, back, and triceps faster." />
+  <title>FlexBoard — The Smart Push-Up Board</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#" class="nav__brand">
+        <span class="logo-mark">FB</span>
+        <span class="logo-text">FlexBoard</span>
+      </a>
+      <nav class="nav__links">
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#tracker">Tracker</a>
+        <a href="#pricing">Pricing</a>
+      </nav>
+      <a href="#pricing" class="btn btn--primary btn--sm">Buy now</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <span class="eyebrow">New · Pro Edition</span>
+        <h1>Build a stronger upper body with one smart board.</h1>
+        <p class="lede">FlexBoard's color-coded grip system targets your chest, shoulders, back, and triceps — so every rep counts. Foldable, portable, and gym-quality.</p>
+        <div class="hero__cta">
+          <a href="#pricing" class="btn btn--primary">Get FlexBoard — $59</a>
+          <a href="#tracker" class="btn btn--ghost">Try the tracker</a>
+        </div>
+        <ul class="hero__stats">
+          <li><strong>9</strong><span>grip positions</span></li>
+          <li><strong>4</strong><span>muscle zones</span></li>
+          <li><strong>30 lb</strong><span>folded weight</span></li>
+        </ul>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <div class="board">
+          <div class="board__grid">
+            <div class="slot slot--red" data-label="Chest"></div>
+            <div class="slot slot--red" data-label="Chest"></div>
+            <div class="slot slot--blue" data-label="Shoulders"></div>
+            <div class="slot slot--blue" data-label="Shoulders"></div>
+            <div class="slot slot--yellow" data-label="Back"></div>
+            <div class="slot slot--yellow" data-label="Back"></div>
+            <div class="slot slot--green" data-label="Triceps"></div>
+            <div class="slot slot--green" data-label="Triceps"></div>
+            <div class="slot slot--center" data-label="Standard"></div>
+          </div>
+          <div class="board__shadow"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Engineered for every muscle.</h2>
+        <p>Color-coded zones move the load to where you want it. No guesswork, just gains.</p>
+      </div>
+      <div class="features">
+        <article class="feature">
+          <div class="feature__dot feature__dot--red"></div>
+          <h3>Chest</h3>
+          <p>Wide-grip positions emphasize the pectoral muscles for fuller, stronger chest development.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__dot feature__dot--blue"></div>
+          <h3>Shoulders</h3>
+          <p>Forward-angled grips shift the load to your deltoids for sculpted, capped shoulders.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__dot feature__dot--yellow"></div>
+          <h3>Back</h3>
+          <p>Reverse grips activate the lats and rhomboids — push-ups that train your pull muscles too.</p>
+        </article>
+        <article class="feature">
+          <div class="feature__dot feature__dot--green"></div>
+          <h3>Triceps</h3>
+          <p>Narrow, close-grip slots isolate the triceps for stronger lockout and bigger arms.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section id="how" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Three steps to better push-ups.</h2>
+        <p>Set it up in seconds. Train smarter in minutes.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num">01</span>
+          <h3>Unfold the board</h3>
+          <p>The hinged frame snaps open and lays flat on any surface — home, gym, or hotel room.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">02</span>
+          <h3>Pick a color</h3>
+          <p>Insert the handles into the slots that match your target muscle group.</p>
+        </li>
+        <li class="step">
+          <span class="step__num">03</span>
+          <h3>Press &amp; track</h3>
+          <p>Use the in-page tracker to log sets, count reps, and beat your last workout.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Tracker -->
+  <section id="tracker" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Live workout tracker</h2>
+        <p>Tap a zone, count your reps, and log the set. Your progress is saved on this device.</p>
+      </div>
+
+      <div class="tracker">
+        <div class="tracker__panel">
+          <div class="zones" role="tablist" aria-label="Muscle zone">
+            <button class="zone zone--red is-active" data-zone="chest" role="tab" aria-selected="true">Chest</button>
+            <button class="zone zone--blue" data-zone="shoulders" role="tab" aria-selected="false">Shoulders</button>
+            <button class="zone zone--yellow" data-zone="back" role="tab" aria-selected="false">Back</button>
+            <button class="zone zone--green" data-zone="triceps" role="tab" aria-selected="false">Triceps</button>
+          </div>
+
+          <div class="counter" aria-live="polite">
+            <div class="counter__label">Reps this set</div>
+            <div class="counter__value" id="repCount">0</div>
+            <div class="counter__controls">
+              <button class="btn btn--ghost btn--icon" id="decBtn" aria-label="Decrease reps">−</button>
+              <button class="btn btn--primary btn--big" id="incBtn">+1 Rep</button>
+              <button class="btn btn--ghost btn--icon" id="resetBtn" aria-label="Reset reps">↺</button>
+            </div>
+            <button class="btn btn--secondary" id="logBtn">Log set</button>
+          </div>
+        </div>
+
+        <aside class="tracker__log">
+          <div class="log__head">
+            <h3>Today's sets</h3>
+            <button class="link" id="clearBtn">Clear</button>
+          </div>
+          <ul class="log" id="logList">
+            <li class="log__empty">No sets logged yet. Press <strong>+1 Rep</strong> to start.</li>
+          </ul>
+          <div class="totals">
+            <div><span>Total reps</span><strong id="totalReps">0</strong></div>
+            <div><span>Sets</span><strong id="totalSets">0</strong></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing / CTA -->
+  <section id="pricing" class="section section--cta">
+    <div class="container cta">
+      <div class="cta__copy">
+        <h2>Ready to press more?</h2>
+        <p>Free shipping in the US. 30-day money-back guarantee. Lifetime warranty on the frame.</p>
+      </div>
+      <div class="cta__card">
+        <div class="cta__price"><span>$</span>59<small>.00</small></div>
+        <ul class="cta__list">
+          <li>Foldable steel-reinforced frame</li>
+          <li>4 color-coded grip handles</li>
+          <li>Non-slip foam base</li>
+          <li>Travel bag included</li>
+        </ul>
+        <a href="#" class="btn btn--primary btn--block">Add to cart</a>
+        <p class="cta__fine">Ships in 2 business days</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo-mark">FB</span>
+        <span>FlexBoard</span>
+      </div>
+      <p class="footer__copy">© 2026 FlexBoard. Train hard, train smart.</p>
+      <div class="footer__links">
+        <a href="#">Support</a>
+        <a href="#">Returns</a>
+        <a href="#">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
